@@ -1,8 +1,6 @@
--- Apartado 3.1: inserciones escritas a mano en la consola de MySQL
+-- Apartado 3.1: insercion escrita a mano en la consola de MySQL
+-- (la fila de categoriaEquipo ya se metio desde phpMyAdmin en el apartado 1)
 USE iroom;
-
-INSERT INTO categoriaEquipo (nombre, descripcion)
-VALUES ('Ambiental', 'Equipos que miden el ambiente de la habitación');
 
 INSERT INTO concentrador (nombre, descripcion, clave_externa, gisLatitud, gisLongitud, macAddress,
                           numeroSerie, categoriaEqId, ipAddress, ipPort, accessURL)
